@@ -1,0 +1,23 @@
+# stransky.tech
+
+> David Stránský vyvíjí e-shopy a automatizuje jejich provoz. Česko.
+
+## Co dělám
+
+- Vývoj e-shopů od základu, bez krabicových platforem.
+- Automatizace provozu: objednávky, párování plateb z banky, faktury, sklad, e-maily zákazníkům.
+- Napojení na banku, platby a e-mailové služby.
+
+## Ukázka práce
+
+- E-shop Kavárna na cestě: https://www.kavarnanaceste.cz
+
+## Kontakt
+
+- E-mail: david@stransky.tech
+- Web: https://stransky.tech
+
+## Údaje
+
+- David Stránský, IČO 03646301, Chlebov 68, 392 01
+- Podnikatel zapsaný v živnostenském rejstříku
