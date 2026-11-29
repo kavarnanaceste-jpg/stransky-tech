@@ -29,7 +29,8 @@
         "postalCode": "392 01",
         "addressCountry": "CZ"
       },
-      "identifier": { "@type": "PropertyValue", "propertyID": "IČO", "value": "03646301" }
+      "identifier": { "@type": "PropertyValue", "propertyID": "IČO", "value": "03646301" },
+      "workExample": { "@type": "WebSite", "name": "Kavárna na cestě – e-shop", "url": "https://www.kavarnanaceste.cz/" }
     },
     {
       "@type": "ProfessionalService",
@@ -76,53 +77,7 @@
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Jsem David. Vyvíjím e-shopy a automatizuji jejich provoz.">
 <meta name="twitter:card" content="summary_large_image">
-<style>
-  :root {
-    --bg: #ffffff;
-    --text: #18181b;
-    --muted: #8a8a90;
-    --line: #e6e6e4;
-  }
-  html { color-scheme: only light; }
-  * { box-sizing: border-box; margin: 0; padding: 0; }
-  html { -webkit-text-size-adjust: 100%; }
-  body {
-    background: var(--bg);
-    color: var(--text);
-    font: 18px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
-    -webkit-font-smoothing: antialiased;
-  }
-  a { color: inherit; text-decoration: underline; text-decoration-color: var(--muted); text-underline-offset: 3px; }
-  a:hover { text-decoration-color: currentColor; }
-  .wrap { max-width: 720px; margin: 0 auto; padding: 0 20px; min-height: 100vh; min-height: 100svh; display: flex; flex-direction: column; }
-
-  header { padding: 32px 0; }
-  .logo { font-weight: 600; text-decoration: none; letter-spacing: -.01em; }
-  .logo span { color: var(--muted); }
-
-  main { flex: 1; display: flex; flex-direction: column; justify-content: center; padding: 40px 0 120px; }
-  h1, .contact {
-    font-size: clamp(30px, 5.4vw, 44px);
-    line-height: 1.18;
-    font-weight: 600;
-    letter-spacing: -.025em;
-  }
-  .pre { color: var(--muted); }
-  .contact { margin-top: .6em; }
-  .contact a { color: var(--muted); text-decoration: none; }
-  .contact a:hover { color: var(--text); text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 6px; }
-
-  footer {
-    padding: 32px 0;
-    color: var(--muted); font-size: 14px; font-weight: 600; letter-spacing: -.01em; line-height: 1.6;
-  }
-
-  @media (max-width: 560px) {
-    body { font-size: 17px; }
-    .wrap { padding: 0 16px; }
-    main { padding: 24px 0 72px; }
-  }
-</style>
+<link rel="stylesheet" href="/styl.css">
 </head>
 <body>
 <div class="wrap">
@@ -132,7 +87,7 @@
   </header>
 
   <main>
-    <h1><span class="pre">Jsem David.</span> Vyvíjím e&#8209;shopy a&nbsp;automatizuji jejich provoz.</h1>
+    <h1><span class="pre">Jsem David.</span> Vyvíjím <a class="work" href="https://www.kavarnanaceste.cz/" title="Ukázka: e-shop Kavárna na cestě">e&#8209;shopy</a> a&nbsp;automatizuji jejich provoz.</h1>
     <p class="contact"><a id="m">david (zavináč) stransky.tech</a></p>
   </main>
 
